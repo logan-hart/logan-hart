@@ -14,7 +14,6 @@ I am Co-Founder and CTO at [Red Eye Tickets](https://github.com/Red-Eye-Tickets)
 ## Selected work
 
 - [Product engineering portfolio](https://github.com/logan-hart/logan-hartman-portfolio) — case studies, workflow artifacts, architecture decisions, and interaction demos
-- [Pathfinder](https://logan-hart.github.io/pathfinder/) — an interactive visualization of Dijkstra's shortest-path algorithm
 - Red Eye Tickets systems case study — sanitized product and operational evidence in the portfolio repository
 
 ## Connect
