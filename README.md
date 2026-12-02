@@ -1,27 +1,25 @@
 # Logan Hartman
 
-**Product Engineer and technical founder building reliable software for real operations.**
+**Design Engineer, Product Engineer, and technical founder.**
 
-I’m the Co-Founder and CTO of Red Eye Tickets and its sole technical contributor. I built and operate a Rails, React, and PostgreSQL event-commerce platform spanning payments, inventory, ticketing, producer and administrator tools, reporting, support, and live admissions.
+I design and build for the web. I care about the rhythm of a page, how an interaction feels, and what happens when someone actually uses it. My work ranges from Broadway production websites to the ticketing platform I co-founded.
 
-The central engineering challenge is preserving a chain of promises from payment to inventory to ticket delivery to venue admission. I work directly with users and operators, make critical states and failure modes explicit, and remain accountable through implementation, testing, release, recovery, and iteration.
+I’m the co-founder and CTO of Red Eye Tickets and its sole technical contributor. I built and operate a Rails, React, and PostgreSQL platform that handles everything from choosing a seat and paying for it to scanning the ticket at the door. I work directly with producers and operations staff to make those workflows easier to use and easier to support.
 
 ## What I build
 
-- Full-stack product systems shaped by real users and operating constraints
-- Payment and inventory workflows designed for retries, concurrency, asynchronous providers, and partial failure
-- Tests, observability, release controls, rollback, and production verification
-- AI-assisted implementation and production operations with explicit policy, human approval, and maturity boundaries
-- Responsive interfaces and interaction systems
+- Responsive interfaces with custom motion, typography, and interaction design
+- Full-stack products for buyers, producers, and operations teams
+- Payment and inventory workflows that handle retries, concurrent requests, and partial failures
+- Tests, observability, and release tools that help diagnose and recover from problems
 
 ## Selected work
 
-- [Product engineering portfolio](https://logan-hartman-portfolio.onrender.com/): Case studies, architecture decisions, incidents, technical evidence, and interaction demos
-- [Red Eye Tickets: From payment to admission](https://logan-hartman-portfolio.onrender.com/work/red-eye-tickets/): Product and engineering ownership across commerce, operations, and reliability
-- [Payment reliability](https://logan-hartman-portfolio.onrender.com/work/red-eye-tickets/payment-integration/): Idempotency, provider-specific protocols, webhooks, reconciliation, and recovery
-- [Testing, release, and recovery](https://logan-hartman-portfolio.onrender.com/work/red-eye-tickets/reliability/): Automated verification, production canaries, rollback, and guarded operations
-- [Portfolio source and sanitized evidence](https://github.com/logan-hart/logan-hartman-portfolio): Next.js and TypeScript source, CI, fixtures, and privacy-boundary checks
+- [Red Eye Tickets](https://spotlightnyc.com/homepage-redeye.html): Interactive studies of ticketing, checkout, seat selection, reporting, and event operations
+- [CATS: The Jellicle Ball](https://spotlightnyc.com/homepage-cats.html): A Broadway campaign website built with the design and marketing teams, with responsive layouts and custom motion
+- [WANTED](https://spotlightnyc.com/homepage-wanted.html): Design and frontend work for a Broadway production website
+- [Form / Motion](https://spotlightnyc.com/homepage-motion-studies.html): Web experiments in interaction and motion
 
 ## Connect
 
-[Portfolio](https://logan-hartman-portfolio.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/logan-hartman4104/)
+[Spotlight](https://spotlightnyc.com/) · [LinkedIn](https://www.linkedin.com/in/logan-hartman4104/)
