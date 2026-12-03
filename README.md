@@ -2,7 +2,7 @@
 
 **Design Engineer, Product Engineer, and Technical Founder**
 
-I design web experiences and build the systems behind them. My work spans Broadway production websites, interactive experiments, and the ticketing platform I co-founded, with attention to typography, motion, and how an interface responds.
+I design web experiences and build the systems behind them. My work spans Broadway production websites, 3d tooling for researchers, and the ticketing platform I co-founded, with attention to typography, motion, and how an interface responds and feels.
 
 I’m the co-founder and CTO of **Red Eye Tickets** and its sole technical contributor. I rebuilt our WordPress MVP as a **React frontend, Rails API, and PostgreSQL application** supporting event discovery, ticket sales, payments, and admissions. Working directly with producers and operations staff, I take the product from discovery and design through implementation, testing, deployment, and ongoing support.
 
