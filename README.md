@@ -14,6 +14,7 @@ I design web experiences and build the systems behind them. My work spans Broadw
 - **Inventory and reservations:** General-admission and seat-level inventory using expiring holds, database transactions, and PostgreSQL row-level locking to coordinate concurrent requests. Server-side validation enforces availability, sales windows, and access rules.
 - **Payments and recovery:** Authorize.Net, Apple Pay, and Google Pay checkout with order-bound idempotency, persisted order snapshots, integer-cent calculations, and webhook processing. Reconciliation handles uncertain payment outcomes; refund and void workflows keep financial records and ticket inventory aligned.
 - **Tickets and operations:** QR ticket issuance, mobile ticket presentation, and check-in with duplicate-scan feedback, alongside producer tools for event setup, pricing, sales reporting, refunds, and permissions.
+- **Role-based access:** Built React interfaces that show controls based on the user’s permissions, with Rails enforcing access to the underlying data and actions.
 - **Testing and production:** Automated coverage for business rules, APIs, and user journeys, supported by background jobs, CI, monitoring, and deployment checks. I trace production failures across the application and its integrations, then turn those findings into fixes, regression tests, and better diagnostics.
 
 ## Core tools
