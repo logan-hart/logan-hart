@@ -4,7 +4,7 @@
 
 **Red Eye Tickets FY2026 (Oct 2025–Sep 2026):** $1.5M+ in ticket sales volume, 31.7K+ completed orders, and 20.7K+ users.
 
-I’m the co-founder and CTO of **Red Eye Tickets** and its sole technical contributor. I rebuilt our WordPress MVP as a **React frontend, Rails API, and PostgreSQL application** supporting event discovery, ticket sales, payments, and admissions. Working directly with producers and operations staff, I take the product from discovery and design through implementation, testing, deployment, and ongoing support.
+I’m the co-founder and CTO of **Red Eye Tickets** and its sole technical contributor. I rebuilt our WordPress MVP as a **React frontend, Rails API, and PostgreSQL application** supporting event discovery, ticket sales, payments, and admissions. I also built sales analytics for producers and accounting tools for payout reporting and payment reconciliation. Working directly with producers and operations staff, I take the product from discovery and design through implementation, testing, deployment, and ongoing support.
 
 I design web experiences and build the systems behind them. My work spans Broadway production websites, 3d tooling for researchers, and the ticketing platform I co-founded, with attention to typography, motion, and how an interface responds and feels.
 
